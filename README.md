@@ -39,11 +39,13 @@ La web ha sido diseñada siguiendo estándares de agencias de alto nivel, enfoc�
 
 ## 📂 Estructura del Proyecto
 
-├── index.html # Archivo principal (Todo el código consolidado)
-├── img/ # Carpeta de recursos visuales
-│ ├── kexa-dark.png # Logotipo oficial
-│ └── ... # Imágenes de proyectos (Salud, Viales, etc.)
-└── README.md # Documentación del proyecto
+```bash
+├── index.html          # Archivo principal (Todo el código consolidado)
+├── img/                # Carpeta de recursos visuales
+│   ├── kexa-dark.png   # Logotipo oficial
+│   └── ...             # Imágenes de proyectos (Salud, Viales, etc.)
+└── README.md           # Documentación del proyecto
+```
 
 ---
 
