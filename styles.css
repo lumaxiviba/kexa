@@ -1,6 +1,10 @@
+html,
 body {
   background-color: #0a0a0a;
   color: #f3f4f6;
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
 }
 
 /* --- Custom Scrollbar & Selection --- */
@@ -307,7 +311,7 @@ html,
 .parallax-text-container {
   position: absolute;
   left: 0;
-  width: 100vw;
+  width: 100%;
   overflow: hidden;
   pointer-events: none;
   z-index: 0;
